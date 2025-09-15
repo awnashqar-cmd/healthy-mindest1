@@ -1,0 +1,307 @@
+.mind-1{
+    padding-left: 5px;
+}
+    .smartest{
+        margin-left :5px;
+        margin-top: -50px;
+    }
+    .oplp{
+        position: relative;
+        top: -115px;
+       right:-600px;
+    }
+.vgvg-popo{
+    text-decoration:underline;
+    color: red;
+}
+   .gaga-0{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   }
+    .note {
+        text-decoration: underline;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .line-mind {
+        background-color: black;
+        height: 50px;
+    }
+
+    *,
+    *::before,
+    *::after {
+        border: 0 !important;
+        box-shadow: none !important;
+        outline: none !important;
+    }
+
+    p {
+        background-color: white !important;
+        padding-left: 15px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    h1 {
+        
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .img-1 {
+        text-align: start;
+        height: 300px;
+    }
+
+    .overlay {
+        background-color: #e9e9eb;
+        color: #dc4242;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        width: 500px;
+        text-align: center;
+    }
+
+    .overlay-button {
+        background-color: white;
+        color: #f31212;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        padding: 10px;
+        border-color: #f31212;
+        border-radius: 10px;
+        width: 500px;
+        border-width: 5px;
+    }
+
+    .overlay-button:hover {
+        background-color: #d03a3a;
+        color: white;
+    }
+
+    .overlay-button:focus {
+        background-color: #f31212;
+        color: white;
+    }
+
+    .name-1 {
+        text-decoration: none;
+    }
+
+    .name-1:hover {
+        text-decoration: underline;
+    }
+
+
+    .information-paragraph {
+        border: 2px dashed #f31212;
+        background-color: antiquewhite;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+        margin-bottom: 20px;
+        margin-left: 5px;
+    }
+
+
+
+    .h1-title {
+        text-align: center;
+        background-color: rgb(19, 13, 60);
+        background-size: contain;
+        text-align: start;
+        font-family: Arial, Helvetica, sans-serif;
+        color: aliceblue;
+        border-style: none;
+        border-width: 5px;
+        padding: 0px;
+        padding-top: 25px;
+        padding-bottom: 100px;
+        width: 100.5%;
+        height: 90px;
+        margin: 0px;
+        display: block;
+        margin-bottom: 10px;
+        padding-left: 50px;
+        margin-left: 0%;
+        
+    }
+
+    .h1-title-photo {
+        text-align: center;
+    }
+
+    .mind-questiony {
+        text-align: start;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        text-decoration: underline;
+        padding-bottom:15px;
+        padding-left:15px;
+    }
+
+    .mind-answer {
+        border-color: #e9e9eb;
+        border-style: none;
+        background-color: white;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+        display: block;
+    }
+
+   
+
+    .created-by1 {
+        background-color: #ffc0cb;
+        width: 200px;
+    }
+
+    .text-colors {
+        background-color: #dfd880;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .created-by2 {
+        background-color: #ffc0cb;
+        width: 200px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+    .mental-health {
+       margin-bottom: 100px;
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+    }
+
+    .information-mental-health {
+        border-style: ridge;
+        border-width: 5px;
+        background-color: antiquewhite;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    .mind-question {
+        background-color: rgb(171, 120, 165);
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+    }
+
+    .mind-answer {
+        border-style: ridge;
+        border-width: 5px;
+        background-color: antiquewhite;
+        font-family: Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+    }
+
+    .color-1 {
+        height: 100px;
+        width: 100px;
+        background-color: #42506e;
+    }
+
+    .color-2 {
+        height: 100px;
+        width: 100px;
+        background-color: #ef4e4c;
+    }
+
+    .color-3 {
+        height: 100px;
+        width: 100px;
+        background-color: #3e619b;
+    }
+
+    .color-4 {
+        height: 100px;
+        width: 100px;
+        background-color: #e9e9eb;
+    }
+
+    .color-5 {
+        height: 100px;
+        width: 100px;
+        background-color: #aed36c;
+    }
+
+    .color-6 {
+        height: 100px;
+        width: 100px;
+        background-color: #ffee75;
+    }
+
+    .color-7 {
+        height: 100px;
+        width: 100px;
+        background-color: #ffc0cb;
+    }
+
+    .color-8 {
+        height: 100px;
+        width: 100px;
+        background-color: #88807b;
+    }
+
+    .color-9 {
+        height: 100px;
+        width: 100px;
+        background-color: #808588;
+    }
+
+    .color-10 {
+        height: 100px;
+        width: 100px;
+        background-color: #d6cfc7;
+    }
+
+    .color-11 {
+        height: 100px;
+        width: 100px;
+        background-color: #fbaed2;
+    }
+
+    .color-12 {
+        height: 100px;
+        width: 100px;
+        background-color: #e4ccac;
+    }
+
+    .color-13 {
+        height: 100px;
+        width: 100px;
+        background-color: #dfd880;
+    }
+
+    .color-14 {
+        height: 100px;
+        width: 100px;
+        background-color: #b4918f;
+    }
+
+    .lklk-y{
+        text-decoration: underline;
+    }
+    .technology{
+        color: darkorchid;
+    }
+    .textarea{
+        border-width:5px ;
+        border-color:black ;
+        border-radius: 50px;
+        border-style:ridge;
+        border: black;
+    }
+    h2{
+        padding-left:15px;
+        font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
